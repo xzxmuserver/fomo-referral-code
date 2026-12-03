@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "title": "Fomo trading fee schedule",
+    "checked": "2026-12-01",
+    "sources": [
+      "Fomo Help Center #14436214, Trading fees on fomo, updated 9 Nov 2026",
+      "Fomo Help Center #15453645, Perps Trading Fees, updated 5 Nov 2026",
+      "Fomo Help Center #15171268, How referral codes and fee discounts work, updated 10 Nov 2026"
+    ],
+    "note": "CODE10 gives 10% off the percentage rate only, 0.50% to 0.45%. The $190 to $211 zone is unresolved: the exact fee at $200 with a code is $0.90 or $0.95. Perps are 0.095% per leg with no verified referral discount."
+  },
+  "rows": [
+    {
+      "route": "Solana lowest-fee route",
+      "trade_size_min_usd": "0",
+      "trade_size_max_usd": "5",
+      "fee_without_code": "$0.10",
+      "fee_with_code10": "$0.10",
+      "status": "Verified",
+      "source": "HC 14436214",
+      "checked": "2026-12-01"
+    },
+    {
+      "route": "Solana lowest-fee route",
+      "trade_size_min_usd": "5",
+      "trade_size_max_usd": "47.50",
+      "fee_without_code": "2%",
+      "fee_with_code10": "2%",
+      "status": "Verified",
+      "source": "HC 14436214",
+      "checked": "2026-12-01"
+    },
+    {
+      "route": "Solana lowest-fee route",
+      "trade_size_min_usd": "47.50",
+      "trade_size_max_usd": "189.99",
+      "fee_without_code": "$0.95",
+      "fee_with_code10": "$0.95",
+      "status": "Verified",
+      "source": "HC 14436214",
+      "checked": "2026-12-01"
+    },
+    {
+      "route": "Solana lowest-fee route",
+      "trade_size_min_usd": "190",
+      "trade_size_max_usd": "",
+      "fee_without_code": "0.50%",
+      "fee_with_code10": "0.45% from about $211; $0.90 or $0.95 at $200",
+      "status": "Unresolved 190-211",
+      "source": "HC 14436214",
+      "checked": "2026-12-01"
+    },
+    {
+      "route": "Solana other routes",
+      "trade_size_min_usd": "0",
+      "trade_size_max_usd": "",
+      "fee_without_code": "0.50% min $0.95",
+      "fee_with_code10": "0.45% min $0.95",
+      "status": "Verified",
+      "source": "HC 14436214",
+      "checked": "2026-12-01"
+    },
+    {
+      "route": "Other 7 chains (Base BNB Chain Monad Ethereum Robinhood Chain Arc Elysium)",
+      "trade_size_min_usd": "0",
+      "trade_size_max_usd": "",
+      "fee_without_code": "0.50% + network fee",
+      "fee_with_code10": "0.45% + network fee",
+      "status": "Verified",
+      "source": "HC 14436214",
+      "checked": "2026-12-01"
+    },
+    {
+      "route": "Perpetual futures (perps)",
+      "trade_size_min_usd": "0",
+      "trade_size_max_usd": "",
+      "fee_without_code": "0.095% per leg (0.05% Fomo + 0.045% protocol)",
+      "fee_with_code10": "0.095% per leg (no discount verified)",
+      "status": "Not verified (discount)",
+      "source": "HC 15453645",
+      "checked": "2026-12-01"
+    },
+    {
+      "route": "Select lowered-fee major tokens",
+      "trade_size_min_usd": "0",
+      "trade_size_max_usd": "",
+      "fee_without_code": "0.05%",
+      "fee_with_code10": "0.05%",
+      "status": "Verified (minimum fee unpublished)",
+      "source": "HC 14436214",
+      "checked": "2026-12-01"
+    }
+  ]
+}

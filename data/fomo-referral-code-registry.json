@@ -1,0 +1,837 @@
+{
+  "meta": {
+    "title": "Fomo referral code registry",
+    "codes_count": 116,
+    "checked": "2026-12-03",
+    "checked_note": "Most rows checked 1 Dec 2026. DEAL and JOIN2026 cashback claims re-verified live 3 Dec 2026: DEAL still 17.5%, JOIN2026 still 15%, DEAL payout log page still 404.",
+    "sources_note": "Built from the 1 Dec 2026 competitor database (208 rows, 80 codes), the 1 Dec 2026 Fomo referral database (209 rows), ChatGPT and Gemini interrogations (1 Dec 2026), and a spot-check search (1 Dec 2026). Invite-page loading is NOT proof: fomo.family/r/<anything> renders the same invite page for any string, so a code is only listed as verified when a second source confirms it."
+  },
+  "groups": {
+    "ai": {
+      "claim_en": "No benefit stated in any public source",
+      "claim_id": "Tidak ada manfaat yang dinyatakan di sumber publik mana pun",
+      "label_en": "AI report only",
+      "label_id": "Hanya laporan AI",
+      "verdict_en": "Found only in an AI chat answer. No independent source found. Unverified.",
+      "verdict_id": "Hanya ditemukan dalam jawaban chat AI. Tidak ada sumber independen. Belum terverifikasi."
+    },
+    "cashback": {
+      "label_en": "Cashback promise",
+      "label_id": "Janji cashback"
+    },
+    "dead": {
+      "label_en": "Dead",
+      "label_id": "Mati"
+    },
+    "ghost": {
+      "claim_en": "No benefit stated anywhere public",
+      "claim_id": "Tidak ada manfaat yang dinyatakan di mana pun secara publik",
+      "label_en": "No footprint",
+      "label_id": "Tanpa jejak",
+      "verdict_en": "No public footprint found: no site, no operator, no page. Any referral count reported for this code is unverified.",
+      "verdict_id": "Tidak ditemukan jejak publik: tidak ada situs, operator, atau halaman. Jumlah referral apa pun yang dilaporkan untuk kode ini tidak terverifikasi."
+    },
+    "honest": {
+      "claim_en": "10% off trading fees (0.50% to 0.45%)",
+      "claim_id": "Diskon 10% atas fee trading (0,50% jadi 0,45%)",
+      "label_en": "Honest 10%",
+      "label_id": "Jujur 10%",
+      "verdict_en": "Honest 10%, as Fomo documents. Same as every valid code.",
+      "verdict_id": "Jujur 10%, sesuai dokumen Fomo. Sama seperti semua kode valid."
+    },
+    "inflated": {
+      "label_en": "Inflated claim",
+      "label_id": "Klaim berlebihan"
+    },
+    "own": {
+      "label_en": "This site",
+      "label_id": "Situs ini"
+    },
+    "suspicious": {
+      "label_en": "Suspicious",
+      "label_id": "Mencurigakan"
+    }
+  },
+  "codes": [
+    {
+      "claim_en": "10% off trading fees (0.50% to 0.45%)",
+      "claim_id": "Diskon 10% atas fee trading (0,50% jadi 0,45%)",
+      "code": "CODE10",
+      "g": "own",
+      "src": "https://referralcode.site/",
+      "verdict_en": "This site's code. 10% off, verified live by the site owner in the Fomo app, 29 Nov 2026.",
+      "verdict_id": "Kode situs ini. Diskon 10%, terverifikasi live oleh pemilik situs di aplikasi Fomo, 29 Nov 2026."
+    },
+    {
+      "claim_en": "10% off trading fees (0.50% to 0.45%)",
+      "claim_id": "Diskon 10% atas fee trading (0,50% jadi 0,45%)",
+      "code": "FREEFEES",
+      "g": "own",
+      "src": "https://fomofamilyweb.com/",
+      "verdict_en": "The same owner's other code, on fomofamilyweb.com. Same documented 10% off.",
+      "verdict_id": "Kode lain milik pemilik yang sama, di fomofamilyweb.com. Diskon 10% yang sama, terdokumentasi."
+    },
+    {
+      "claim_en": "10% off trading fees (0.50% to 0.45%)",
+      "claim_id": "Diskon 10% atas fee trading (0,50% jadi 0,45%)",
+      "code": "OFFFEE",
+      "g": "own",
+      "src": "",
+      "verdict_en": "The same owner's other code. Same documented 10% off.",
+      "verdict_id": "Kode lain milik pemilik yang sama. Diskon 10% yang sama, terdokumentasi."
+    },
+    {
+      "code": "345436",
+      "g": "honest",
+      "src": "https://fomofamily.com/"
+    },
+    {
+      "code": "ACCESS",
+      "g": "honest",
+      "src": "https://intercom.help/kingstontown/en/articles/18352987-fomo-app-referral-code-access-claim-a-10-fee-discount"
+    },
+    {
+      "code": "ALERTS_FAMILY",
+      "g": "honest",
+      "src": "https://fomoalerts.family/"
+    },
+    {
+      "code": "AntoineRSX",
+      "g": "honest",
+      "src": "https://stalkchain.com/blog/fomo-referral-code"
+    },
+    {
+      "code": "architectrade",
+      "g": "honest",
+      "src": "https://www.instagram.com/reel/DgK5KeRRqVi/"
+    },
+    {
+      "code": "bala162",
+      "g": "honest",
+      "src": "https://www.youtube.com/shorts/px650gINLTA"
+    },
+    {
+      "code": "bogo10",
+      "g": "honest",
+      "src": "https://medium.com/coinmonks/best-robinhood-chain-meme-coin-trading-platforms-in-2026-gmgn-vs-axiom-vs-fomo-vs-terminal-43e130d87181"
+    },
+    {
+      "code": "Coinperpscom",
+      "g": "honest",
+      "src": "https://www.coinperps.com/referral-codes/fomo"
+    },
+    {
+      "code": "CRYPTODYLNEWS",
+      "g": "honest",
+      "src": "https://www.facebook.com/reel/2644258095994927/"
+    },
+    {
+      "code": "cryptodaily",
+      "g": "honest",
+      "src": "https://www.instagram.com/p/DcCXSU3oCyL/"
+    },
+    {
+      "code": "cryptofree",
+      "g": "honest",
+      "src": "https://fomoappreview.com/"
+    },
+    {
+      "code": "cryptogems10",
+      "g": "honest",
+      "src": "https://huggingface.co/datasets/bestinvitecodes/FomoReferralCode"
+    },
+    {
+      "code": "CryptoGorilla",
+      "g": "honest",
+      "src": "https://www.youtube.com/watch?v=0fG6HMBIskk"
+    },
+    {
+      "code": "CUT10",
+      "g": "honest",
+      "src": "https://intercom.help/kingstontown/en/articles/18353013-fomo-app-referral-code-cut10-claim-a-10-lifetime-discount-on-trading-fees"
+    },
+    {
+      "code": "datawallet10",
+      "g": "honest",
+      "src": "https://www.datawallet.com/crypto/fomo-referral-code"
+    },
+    {
+      "code": "family25trade",
+      "g": "honest",
+      "src": "https://fomofamilyapp.com/"
+    },
+    {
+      "code": "feerebate",
+      "g": "honest",
+      "src": "https://fomofamilycode.com/"
+    },
+    {
+      "code": "findcodes",
+      "g": "honest",
+      "src": "https://find.codes/fomo"
+    },
+    {
+      "code": "GEMQUEENX",
+      "g": "honest",
+      "src": "https://fomotrading.app/"
+    },
+    {
+      "code": "GET10OFF",
+      "g": "honest",
+      "src": "https://trenchfees.com/pages/fomo-deal-vs-vip50-join100-fact-check-2026"
+    },
+    {
+      "code": "GOLD100",
+      "g": "honest",
+      "src": "https://referralcodegeek.com/fomo/"
+    },
+    {
+      "code": "iamsmart",
+      "g": "honest",
+      "src": "https://sellthepump.com/fomo-referral-code"
+    },
+    {
+      "code": "Iocke",
+      "g": "honest",
+      "src": "https://huggingface.co/datasets/memecoinguru/fomo-referral-code"
+    },
+    {
+      "code": "Kmanus88",
+      "g": "honest",
+      "src": "https://www.youtube.com/watch?v=X6J3ByTqhLY"
+    },
+    {
+      "code": "maxama",
+      "g": "honest",
+      "src": "https://degenapps.com/learn/how-referral-codes-work/"
+    },
+    {
+      "code": "MuddyOkaySkink",
+      "g": "honest",
+      "src": "https://www.fomoapp.io/referral-code/"
+    },
+    {
+      "code": "partner10",
+      "g": "honest",
+      "src": "https://huggingface.co/datasets/ReferralDataHub/axiom-referral-code"
+    },
+    {
+      "code": "REBATE",
+      "g": "honest",
+      "src": "https://fomoappreferralcode.com/"
+    },
+    {
+      "code": "rohit40",
+      "g": "honest",
+      "src": "https://www.instagram.com/p/DgHwRJVTCP4/"
+    },
+    {
+      "code": "SAVE2026",
+      "g": "honest",
+      "src": "https://medium.com/@fomoreferral/fomo-invite-code-save2026-where-to-enter-it-and-the-one-code-that-gives-more-413f442e24fa"
+    },
+    {
+      "code": "Shailesh",
+      "g": "honest",
+      "src": "https://pitchcentric.com/podcast/fomo-referral-code-shailesh-reddit-guide-10-off-explained"
+    },
+    {
+      "code": "Silverfire437",
+      "g": "honest",
+      "src": "https://medium.com/@jerrylynch22701/fomo-family-referral-code-use-silverfire437-for-10-off-fees-6fc40ee30a8c"
+    },
+    {
+      "claim_en": "10% off trading fees (0.50% to 0.45%). No cashback.",
+      "claim_id": "Diskon 10% atas fee trading (0,50% jadi 0,45%). Tanpa cashback.",
+      "code": "SMARTUSER",
+      "g": "honest",
+      "src": "https://refalder.com/",
+      "verdict_en": "Honest 10%, as Fomo documents. Same as every valid code. Note: a copy site, copytradehq.com, wrongly claims the standard fee is 1.00% and the discount is 50% off. The standard fee is 0.50%.",
+      "verdict_id": "Jujur 10%, sesuai dokumen Fomo. Sama seperti semua kode valid. Catatan: sebuah situs salinan, copytradehq.com, salah mengklaim fee standar 1,00% dan diskonnya 50%. Fee standar adalah 0,50%."
+    },
+    {
+      "claim_en": "10% off trading fees (0.50% to 0.45%). No cashback.",
+      "claim_id": "Diskon 10% atas fee trading (0,50% jadi 0,45%). Tanpa cashback.",
+      "code": "THESES",
+      "g": "honest",
+      "src": "https://fomotraders.app/",
+      "verdict_en": "Honest 10%, as Fomo documents. The code was checked live in Fomo's Rewards screen on 18 Nov 2026.",
+      "verdict_id": "Jujur 10%, sesuai dokumen Fomo. Kode ini dicek live di layar Rewards Fomo pada 18 Nov 2026."
+    },
+    {
+      "claim_en": "10% off trading fees (0.50% to 0.45%). The name suggests more, the page claims only 10%.",
+      "claim_id": "Diskon 10% atas fee trading (0,50% jadi 0,45%). Namanya menyiratkan lebih, halamannya hanya mengklaim 10%.",
+      "code": "VIP10",
+      "g": "honest",
+      "src": "https://fomofamily.discount/",
+      "verdict_en": "Honest 10%, as Fomo documents. Misleading name, honest page.",
+      "verdict_id": "Jujur 10%, sesuai dokumen Fomo. Nama menyesatkan, halaman jujur."
+    },
+    {
+      "claim_en": "10% off trading fees (0.50% to 0.45%). The name suggests 50%, the page claims only 10%.",
+      "claim_id": "Diskon 10% atas fee trading (0,50% jadi 0,45%). Namanya menyiratkan 50%, halamannya hanya mengklaim 10%.",
+      "code": "VIP50",
+      "g": "honest",
+      "src": "https://trenchfees.com/codes/fomo",
+      "verdict_en": "Honest 10%, as Fomo documents. Misleading name, honest page. Trenchfees' own line: extra cashback, none.",
+      "verdict_id": "Jujur 10%, sesuai dokumen Fomo. Nama menyesatkan, halaman jujur. Kalimat Trenchfees sendiri: extra cashback, tidak ada."
+    },
+    {
+      "code": "zakariyasharif9",
+      "g": "honest",
+      "src": "https://www.youtube.com/watch?v=6PAQ_QB47Yc"
+    },
+    {
+      "claim_en": "Referral discount. No percentage stated.",
+      "claim_id": "Diskon referral. Tidak ada persentase yang dinyatakan.",
+      "code": "zeeaio",
+      "g": "honest",
+      "src": "https://xfollowtracker.com/fomo-app-invite-code",
+      "verdict_en": "No inflated claim found. Last verified 1 Sep 2026 by the listing page.",
+      "verdict_id": "Tidak ditemukan klaim berlebihan. Terakhir diverifikasi 1 Sep 2026 oleh halaman listing."
+    },
+    {
+      "claim_en": "10% off + 17.5% cashback in USDC, raised from 12.5% on 1 Dec 2026",
+      "claim_id": "Diskon 10% + cashback 17,5% dalam USDC, naik dari 12,5% pada 1 Des 2026",
+      "code": "DEAL",
+      "g": "cashback",
+      "src": "https://fomoreferraldeal.com/deal-cashback/",
+      "verdict_en": "Cashback promised, not proven. Net fee $3.71 per $1,000 IF paid. No payout at the promised rate has been verified: the only documented payment is $700 in flat $50 upfront payments (Sep-Oct 2026), and the November payout-log entry has since disappeared from the live pages.",
+      "verdict_id": "Cashback dijanjikan, belum terbukti. Fee bersih $3,71 per $1.000 BILA dibayar. Tidak ada payout sesuai janji yang terverifikasi: satu-satunya pembayaran yang terdokumentasi adalah $700 dalam pembayaran di muka $50 flat (Sep-Okt 2026), dan entri log payout November sudah hilang dari halaman live."
+    },
+    {
+      "claim_en": "10% off + 15% cashback in USDC",
+      "claim_id": "Diskon 10% + cashback 15% dalam USDC",
+      "code": "JOIN2026",
+      "g": "cashback",
+      "src": "https://fomoappreferral.com/cashback/",
+      "verdict_en": "Cashback promised, not proven. Net fee $3.83 per $1,000 IF paid. First round due 1 Dec 2026, no proof by 1 Dec 2026, and its own policy says payout amounts are never published publicly, so public proof can never exist. Its FAQ still contradicts itself on perps: the summary says no discount or cashback, Q15 says 15% of the perps fee is returned.",
+      "verdict_id": "Cashback dijanjikan, belum terbukti. Fee bersih $3,83 per $1.000 BILA dibayar. Ronde pertama jatuh tempo 1 Des 2026, belum ada bukti per 1 Des 2026, dan kebijakannya sendiri menyatakan jumlah payout tidak pernah dipublikasikan, jadi bukti publik tidak akan pernah ada. FAQ-nya masih kontradiktif soal perps: ringkasannya bilang tidak ada diskon atau cashback, Q15 bilang 15% fee perps dikembalikan."
+    },
+    {
+      "claim_en": "100% off trading fees (headline)",
+      "claim_id": "Diskon 100% atas fee trading (judul)",
+      "code": "BOOST100",
+      "g": "inflated",
+      "src": "https://intercom.help/kingstontown/en/articles/18352975-fomo-app-referral-code-boost100-boost-your-savings-with-100-off-trading-fees",
+      "verdict_en": "False headline. The same page admits the real benefit is 10% (0.50% to 0.45%).",
+      "verdict_id": "Judul palsu. Halaman yang sama mengakui manfaat sebenarnya adalah 10% (0,50% jadi 0,45%)."
+    },
+    {
+      "claim_en": "100% off trading fees",
+      "claim_id": "Diskon 100% atas fee trading",
+      "code": "DISCOUNT100",
+      "g": "inflated",
+      "src": "https://huggingface.co/datasets/Referral-code123/fomo-referral-code-discount100-trading-fee-discount-2026",
+      "verdict_en": "False. Fomo documents 10% (0.50% to 0.45%). No code removes the fee entirely.",
+      "verdict_id": "Palsu. Fomo mendokumentasikan 10% (0,50% jadi 0,45%). Tidak ada kode yang menghapus fee sepenuhnya."
+    },
+    {
+      "claim_en": "100% off trading fees (headline)",
+      "claim_id": "Diskon 100% atas fee trading (judul)",
+      "code": "GET100",
+      "g": "inflated",
+      "src": "https://intercom.help/kingstontown/en/articles/18352964-fomo-app-referral-code-get100-claim-a-100-trading-fee-discount",
+      "verdict_en": "False headline. The same page states the real benefit is 10%, 0.50% to 0.45%.",
+      "verdict_id": "Judul palsu. Halaman yang sama menyatakan manfaat sebenarnya adalah 10%, 0,50% jadi 0,45%."
+    },
+    {
+      "claim_en": "100% discount, or 50% off (1.00% to 0.50%)",
+      "claim_id": "Diskon 100%, atau 50% (1,00% jadi 0,50%)",
+      "code": "JOIN100",
+      "g": "inflated",
+      "src": "https://trenchfees.com/pages/fomo-app-referral-code-vip50-vs-join100-verified-guide",
+      "verdict_en": "False on all counts (Trenchfees fact check, 22 Nov 2026). Fomo's standard fee is 0.50%, not 1.00%, and the real discount is 10%.",
+      "verdict_id": "Palsu di semua hitungan (fact check Trenchfees, 22 Nov 2026). Fee standar Fomo adalah 0,50%, bukan 1,00%, dan diskon sebenarnya adalah 10%."
+    },
+    {
+      "claim_en": "100% off trading fees",
+      "claim_id": "Diskon 100% atas fee trading",
+      "code": "NEW100",
+      "g": "inflated",
+      "src": "https://huggingface.co/datasets/Referral-code123/fomo-referral-code-new100-verified-fee-discount-2026",
+      "verdict_en": "False. Fomo documents 10% (0.50% to 0.45%). No code removes the fee entirely.",
+      "verdict_id": "Palsu. Fomo mendokumentasikan 10% (0,50% jadi 0,45%). Tidak ada kode yang menghapus fee sepenuhnya."
+    },
+    {
+      "claim_en": "100% off trading fees (headline)",
+      "claim_id": "Diskon 100% atas fee trading (judul)",
+      "code": "OFF100",
+      "g": "inflated",
+      "src": "https://intercom.help/kingstontown/en/articles/18352968-fomo-app-referral-code-off100-claim-a-100-trading-fee-discount",
+      "verdict_en": "False headline. The same page admits the real benefit is a permanent 10% reduction, 0.50% to 0.45%.",
+      "verdict_id": "Judul palsu. Halaman yang sama mengakui manfaat sebenarnya adalah pengurangan permanen 10%, 0,50% jadi 0,45%."
+    },
+    {
+      "claim_en": "50% off trading fees for life",
+      "claim_id": "Diskon 50% atas fee trading seumur hidup",
+      "code": "OFF50",
+      "g": "inflated",
+      "src": "https://huggingface.co/datasets/Referral-code123/fomo-referral-code-off50-50-percent-lifetime-trading-fee-discount-2026",
+      "verdict_en": "False. Fomo documents 10% (0.50% to 0.45%). No Fomo document promises a discount for life.",
+      "verdict_id": "Palsu. Fomo mendokumentasikan 10% (0,50% jadi 0,45%). Tidak ada dokumen Fomo yang menjanjikan diskon seumur hidup."
+    },
+    {
+      "claim_en": "20% off trading fees",
+      "claim_id": "Diskon 20% atas fee trading",
+      "code": "save20",
+      "g": "inflated",
+      "src": "https://huggingface.co/datasets/Referral-code123/fomo-referral-code-save20-20-percent-fee-discount-2026",
+      "verdict_en": "False. Fomo documents 10% (0.50% to 0.45%).",
+      "verdict_id": "Palsu. Fomo mendokumentasikan 10% (0,50% jadi 0,45%)."
+    },
+    {
+      "claim_en": "25% off trading fees (headline)",
+      "claim_id": "Diskon 25% atas fee trading (judul)",
+      "code": "save25",
+      "g": "inflated",
+      "src": "https://intercom.help/kingstontown/en/articles/18353004-fomo-family-referral-code-save25-how-the-referrer-side-pays",
+      "verdict_en": "False headline. The same page admits the real benefit is 10% (0.50% to 0.45%).",
+      "verdict_id": "Judul palsu. Halaman yang sama mengakui manfaat sebenarnya adalah 10% (0,50% jadi 0,45%)."
+    },
+    {
+      "claim_en": "50% off trading fees (headline)",
+      "claim_id": "Diskon 50% atas fee trading (judul)",
+      "code": "save50",
+      "g": "inflated",
+      "src": "https://intercom.help/kingstontown/en/articles/18353036-fomo-trading-referral-code-save50-fee-discounts-for-active-traders",
+      "verdict_en": "False headline. The same page states Fomo documents a 10% discount, 0.50% to 0.45%.",
+      "verdict_id": "Judul palsu. Halaman yang sama menyatakan Fomo mendokumentasikan diskon 10%, 0,50% jadi 0,45%."
+    },
+    {
+      "claim_en": "95% off trading fees (headline)",
+      "claim_id": "Diskon 95% atas fee trading (judul)",
+      "code": "save95",
+      "g": "inflated",
+      "src": "https://intercom.help/kingstontown/en/articles/18352958-fomo-app-referral-code-save95-cut-your-trading-fees-by-95",
+      "verdict_en": "False headline. The same page states the verified benefit is 10%.",
+      "verdict_id": "Judul palsu. Halaman yang sama menyatakan manfaat terverifikasi adalah 10%."
+    },
+    {
+      "claim_en": "Up to 90% off trading fees",
+      "claim_id": "Diskon hingga 90% atas fee trading",
+      "code": "SAVE90",
+      "g": "inflated",
+      "src": "https://huggingface.co/datasets/Referral-code123/fomoreferralcodeSAVE90",
+      "verdict_en": "False. Fomo documents 10% (0.50% to 0.45%).",
+      "verdict_id": "Palsu. Fomo mendokumentasikan 10% (0,50% jadi 0,45%)."
+    },
+    {
+      "claim_en": "Up to 100% off trading fees",
+      "claim_id": "Diskon hingga 100% atas fee trading",
+      "code": "SAVE100",
+      "g": "inflated",
+      "src": "https://pitchcentric.com/podcast/how-to-use-fomo-app-referral-code-save100-get-100-off-on-trading-fees",
+      "verdict_en": "False. Fomo documents 10% (0.50% to 0.45%). No code removes the fee entirely.",
+      "verdict_id": "Palsu. Fomo mendokumentasikan 10% (0,50% jadi 0,45%). Tidak ada kode yang menghapus fee sepenuhnya."
+    },
+    {
+      "claim_en": "100% off trading fees (headline)",
+      "claim_id": "Diskon 100% atas fee trading (judul)",
+      "code": "START100",
+      "g": "inflated",
+      "src": "https://intercom.help/kingstontown/en/articles/18353019-fomo-app-referral-code-start100-get-100-off-trading-fees",
+      "verdict_en": "False headline. The same page states the real benefit is 10%, and its own FAQ says no valid code removes platform fees completely.",
+      "verdict_id": "Judul palsu. Halaman yang sama menyatakan manfaat sebenarnya adalah 10%, dan FAQ-nya sendiri bilang tidak ada kode valid yang menghapus fee platform sepenuhnya."
+    },
+    {
+      "claim_en": "50% off, 0.25% fee per trade for life. Verified September 2026.",
+      "claim_id": "Diskon 50%, fee 0,25% per trade seumur hidup. Terverifikasi September 2026.",
+      "code": "TRADINGFEE",
+      "g": "inflated",
+      "src": "https://fomo.codes/",
+      "verdict_en": "False, and the page never concedes 10%. Fomo documents 10% (0.50% to 0.45%). This is the only inflated-claim page that does not admit the real rate anywhere.",
+      "verdict_id": "Palsu, dan halaman itu tidak pernah mengakui 10%. Fomo mendokumentasikan 10% (0,50% jadi 0,45%). Ini satu-satunya halaman klaim berlebihan yang tidak mengakui tarif sebenarnya di mana pun."
+    },
+    {
+      "claim_en": "25% off trading fees (reel)",
+      "claim_id": "Diskon 25% atas fee trading (reel)",
+      "code": "varzoa",
+      "g": "inflated",
+      "src": "https://www.facebook.com/reel/1114776434867815/",
+      "verdict_en": "False. Fomo documents 10% (0.50% to 0.45%).",
+      "verdict_id": "Palsu. Fomo mendokumentasikan 10% (0,50% jadi 0,45%)."
+    },
+    {
+      "claim_en": "25% fee rebate via invite link",
+      "claim_id": "Rebate fee 25% lewat invite link",
+      "code": "RERERERERERE",
+      "g": "suspicious",
+      "src": "https://www.memerebate.com/zh/fomo/",
+      "verdict_en": "Suspicious. The string looks like a placeholder, not a username. The 25% is the referrer share, not a discount for you.",
+      "verdict_id": "Mencurigakan. String ini terlihat seperti placeholder, bukan username. Angka 25% itu adalah bagian referrer, bukan diskon untukmu."
+    },
+    {
+      "claim_en": "25% FOMO rebate",
+      "claim_id": "Rebate FOMO 25%",
+      "code": "ZermattLabs",
+      "g": "suspicious",
+      "src": "https://www.zermattlabs.com/",
+      "verdict_en": "Suspicious as a user benefit. The 25% is the referrer share, not a discount for you. No user discount is stated.",
+      "verdict_id": "Mencurigakan sebagai manfaat pengguna. Angka 25% itu adalah bagian referrer, bukan diskon untukmu. Tidak ada diskon pengguna yang dinyatakan."
+    },
+    {
+      "code": "applycash",
+      "g": "ghost",
+      "src": ""
+    },
+    {
+      "code": "BEST100",
+      "g": "ghost",
+      "src": ""
+    },
+    {
+      "code": "bonus2026",
+      "g": "ghost",
+      "src": ""
+    },
+    {
+      "code": "BTC10",
+      "g": "ghost",
+      "src": ""
+    },
+    {
+      "code": "cashback",
+      "g": "ghost",
+      "src": ""
+    },
+    {
+      "claim_en": "Named only in one Trenchfees list, 22 Nov 2026. No benefit of its own stated.",
+      "claim_id": "Hanya disebut dalam satu daftar Trenchfees, 22 Nov 2026. Tidak ada manfaat sendiri yang dinyatakan.",
+      "code": "Cashback100",
+      "g": "ghost",
+      "src": "https://trenchfees.com/pages/fomo-deal-vs-vip50-join100-fact-check-2026",
+      "verdict_en": "No page of its own, no operator identified. Named only in a list of codes with 100 in the name.",
+      "verdict_id": "Tidak ada halaman sendiri, tidak ada operator yang teridentifikasi. Hanya disebut dalam daftar kode yang mengandung 100 di namanya."
+    },
+    {
+      "claim_en": "10% off fees, permanently (per a Sep 2026 audit)",
+      "claim_id": "Diskon 10% atas fee, permanen (menurut audit Sep 2026)",
+      "code": "concept211",
+      "g": "ghost",
+      "src": "",
+      "verdict_en": "Second-hand attribution only. The audit names fomoappguide.com, but that site's homepage does not mention the code (checked 1 Dec 2026).",
+      "verdict_id": "Atribusi tangan kedua saja. Audit itu menyebut fomoappguide.com, tapi homepage situs itu tidak menyebut kode tersebut (dicek 1 Des 2026)."
+    },
+    {
+      "claim_en": "No benefit stated anywhere public",
+      "claim_id": "Tidak ada manfaat yang dinyatakan di mana pun secara publik",
+      "code": "discount",
+      "g": "ghost",
+      "src": "",
+      "verdict_en": "Ghost code. No site, operator, account, or video found in any channel (distribution research, 28 Nov 2026, and fresh searches, 1 Dec 2026). Reported referral counts for it are unverified.",
+      "verdict_id": "Kode hantu. Tidak ada situs, operator, akun, atau video yang ditemukan di kanal mana pun (riset distribusi, 28 Nov 2026, dan pencarian segar, 1 Des 2026). Jumlah referral yang dilaporkan untuk kode ini tidak terverifikasi."
+    },
+    {
+      "code": "FLAT100",
+      "g": "ghost",
+      "src": ""
+    },
+    {
+      "claim_en": "No benefit stated anywhere public. The name suggests a $250 bonus.",
+      "claim_id": "Tidak ada manfaat yang dinyatakan di mana pun secara publik. Namanya menyiratkan bonus $250.",
+      "code": "FOMO250",
+      "g": "ghost",
+      "src": "",
+      "verdict_en": "No public footprint found. The name does not give a $250 bonus: every valid code gives the same 10% off.",
+      "verdict_id": "Tidak ditemukan jejak publik. Namanya tidak memberi bonus $250: semua kode valid memberi diskon 10% yang sama."
+    },
+    {
+      "claim_en": "Named only in one Trenchfees list, 22 Nov 2026. No benefit of its own stated.",
+      "claim_id": "Hanya disebut dalam satu daftar Trenchfees, 22 Nov 2026. Tidak ada manfaat sendiri yang dinyatakan.",
+      "code": "FUN100",
+      "g": "ghost",
+      "src": "https://trenchfees.com/pages/fomo-deal-vs-vip50-join100-fact-check-2026",
+      "verdict_en": "No page of its own, no operator identified. Named only in a list of codes with 100 in the name.",
+      "verdict_id": "Tidak ada halaman sendiri, tidak ada operator yang teridentifikasi. Hanya disebut dalam daftar kode yang mengandung 100 di namanya."
+    },
+    {
+      "claim_en": "Named only in one Trenchfees list, 22 Nov 2026. No benefit of its own stated.",
+      "claim_id": "Hanya disebut dalam satu daftar Trenchfees, 22 Nov 2026. Tidak ada manfaat sendiri yang dinyatakan.",
+      "code": "Gift100",
+      "g": "ghost",
+      "src": "https://trenchfees.com/pages/fomo-deal-vs-vip50-join100-fact-check-2026",
+      "verdict_en": "No page of its own, no operator identified. Named only in a list of codes with 100 in the name.",
+      "verdict_id": "Tidak ada halaman sendiri, tidak ada operator yang teridentifikasi. Hanya disebut dalam daftar kode yang mengandung 100 di namanya."
+    },
+    {
+      "claim_en": "Named only in one Trenchfees list, 22 Nov 2026. No benefit of its own stated.",
+      "claim_id": "Hanya disebut dalam satu daftar Trenchfees, 22 Nov 2026. Tidak ada manfaat sendiri yang dinyatakan.",
+      "code": "grab100",
+      "g": "ghost",
+      "src": "https://trenchfees.com/pages/fomo-deal-vs-vip50-join100-fact-check-2026",
+      "verdict_en": "No page of its own, no operator identified. Named only in a list of codes with 100 in the name.",
+      "verdict_id": "Tidak ada halaman sendiri, tidak ada operator yang teridentifikasi. Hanya disebut dalam daftar kode yang mengandung 100 di namanya."
+    },
+    {
+      "claim_en": "10% off all trading fees (per a Facebook reel and a Hugging Face dataset)",
+      "claim_id": "Diskon 10% atas semua fee trading (menurut reel Facebook dan dataset Hugging Face)",
+      "code": "INDIA10",
+      "g": "ghost",
+      "src": "https://huggingface.co/datasets/ReferralCodes11/Fomo-App-Referral-Code-INDIA10-Get-10-percent-Discount-On-Your-All-Trading-Fees",
+      "verdict_en": "No live source. The Hugging Face dataset is dead (API returns 401, author enumeration empty, 1 Dec 2026). Seen only in Facebook posts, 3-12 Nov 2026.",
+      "verdict_id": "Tidak ada sumber live. Dataset Hugging Face-nya mati (API mengembalikan 401, enumerasi author kosong, 1 Des 2026). Hanya terlihat di postingan Facebook, 3-12 Nov 2026."
+    },
+    {
+      "code": "PROFIT100",
+      "g": "ghost",
+      "src": ""
+    },
+    {
+      "claim_en": "No benefit stated anywhere public. A different code from REBATE.",
+      "claim_id": "Tidak ada manfaat yang dinyatakan di mana pun secara publik. Kode ini berbeda dari REBATE.",
+      "code": "Rebate10",
+      "g": "ghost",
+      "src": "",
+      "verdict_en": "No public footprint found. Not the same code as REBATE.",
+      "verdict_id": "Tidak ditemukan jejak publik. Bukan kode yang sama dengan REBATE."
+    },
+    {
+      "claim_en": "Named only in one Trenchfees list, 22 Nov 2026. No benefit of its own stated.",
+      "claim_id": "Hanya disebut dalam satu daftar Trenchfees, 22 Nov 2026. Tidak ada manfaat sendiri yang dinyatakan.",
+      "code": "trade100",
+      "g": "ghost",
+      "src": "https://trenchfees.com/pages/fomo-deal-vs-vip50-join100-fact-check-2026",
+      "verdict_en": "No page of its own, no operator identified. Named only in a list of codes with 100 in the name.",
+      "verdict_id": "Tidak ada halaman sendiri, tidak ada operator yang teridentifikasi. Hanya disebut dalam daftar kode yang mengandung 100 di namanya."
+    },
+    {
+      "claim_en": "Named once in a Trenchfees list of our codes, 22 Nov 2026. No page of its own.",
+      "claim_id": "Disebut sekali dalam daftar kode Trenchfees, 22 Nov 2026. Tidak ada halaman sendiri.",
+      "code": "trenchfees",
+      "g": "ghost",
+      "src": "https://trenchfees.com/pages/fomo-deal-vs-vip50-join100-fact-check-2026",
+      "verdict_en": "Tentative. Named only once, with no page or proof of its own. Not confirmed as a Fomo code.",
+      "verdict_id": "Tentatif. Hanya disebut sekali, tanpa halaman atau bukti sendiri. Belum terkonfirmasi sebagai kode Fomo."
+    },
+    {
+      "claim_en": "Named only in one Trenchfees list, 22 Nov 2026. No benefit of its own stated.",
+      "claim_id": "Hanya disebut dalam satu daftar Trenchfees, 22 Nov 2026. Tidak ada manfaat sendiri yang dinyatakan.",
+      "code": "vip100",
+      "g": "ghost",
+      "src": "https://trenchfees.com/pages/fomo-deal-vs-vip50-join100-fact-check-2026",
+      "verdict_en": "No page of its own, no operator identified. Named only in a list of codes with 100 in the name.",
+      "verdict_id": "Tidak ada halaman sendiri, tidak ada operator yang teridentifikasi. Hanya disebut dalam daftar kode yang mengandung 100 di namanya."
+    },
+    {
+      "claim_en": "10% off via referral link (0.45%), per an earlier deep read of tradewizbot.pro",
+      "claim_id": "Diskon 10% lewat referral link (0,45%), menurut deep read tradewizbot.pro sebelumnya",
+      "code": "xuankhanhhitech",
+      "g": "ghost",
+      "src": "https://tradewizbot.pro/en/blog/fomo-app-review",
+      "verdict_en": "Not found in the page HTML on a fresh fetch, 1 Dec 2026. The code was hidden in the page before and is not visible now. Treat as unverified.",
+      "verdict_id": "Tidak ditemukan di HTML halaman pada fetch segar, 1 Des 2026. Kode itu sempat tersembunyi di halaman sebelumnya dan kini tidak terlihat. Anggap belum terverifikasi."
+    },
+    {
+      "claim_en": "10% off (when it was a Fomo code)",
+      "claim_id": "Diskon 10% (saat masih menjadi kode Fomo)",
+      "code": "crackedsol",
+      "g": "dead",
+      "src": "",
+      "verdict_en": "Dead as a Fomo code. The site behind it pivoted on 26 Nov 2026. Crackedsol is now an Alertsify promo code, not a Fomo code.",
+      "verdict_id": "Mati sebagai kode Fomo. Situs di baliknya pivot pada 26 Nov 2026. Crackedsol kini kode promo Alertsify, bukan kode Fomo."
+    },
+    {
+      "claim_en": "10% off (when it worked)",
+      "claim_id": "Diskon 10% (saat masih berfungsi)",
+      "code": "WIC10",
+      "g": "dead",
+      "src": "https://referralcode.site/fomo-referral-code-renamed-handle/",
+      "verdict_en": "Dead. The owner renamed their handle, so the old code stopped working and the fee went back to 0.50%. The cautionary case is on this site.",
+      "verdict_id": "Mati. Pemiliknya mengganti handle, jadi kode lama berhenti berfungsi dan fee kembali ke 0,50%. Kasus peringatannya ada di situs ini."
+    },
+    {
+      "code": "3Pump",
+      "g": "ai",
+      "src": ""
+    },
+    {
+      "code": "APPLY100",
+      "g": "ai",
+      "src": ""
+    },
+    {
+      "code": "BONUS100",
+      "g": "ai",
+      "src": ""
+    },
+    {
+      "code": "bmac811",
+      "g": "ai",
+      "src": ""
+    },
+    {
+      "code": "BTCdayu",
+      "g": "ai",
+      "src": ""
+    },
+    {
+      "code": "futuromilionariopb",
+      "g": "ai",
+      "src": ""
+    },
+    {
+      "code": "GET30",
+      "g": "ai",
+      "src": ""
+    },
+    {
+      "code": "heibaizb",
+      "g": "ai",
+      "src": ""
+    },
+    {
+      "code": "HonCulturalWren",
+      "g": "ai",
+      "src": ""
+    },
+    {
+      "code": "iamtrader",
+      "g": "ai",
+      "src": ""
+    },
+    {
+      "claim_en": "Named in a ChatGPT answer. JomoBench is also the name of a fee-benchmarking site.",
+      "claim_id": "Disebut dalam jawaban ChatGPT. JomoBench juga nama sebuah situs pembanding fee.",
+      "code": "JomoBench",
+      "g": "ai",
+      "src": "",
+      "verdict_en": "Found only in an AI chat answer. No independent source found. Unverified. The site jomobench.com is real, but no Fomo code by this name was found on it.",
+      "verdict_id": "Hanya ditemukan dalam jawaban chat AI. Tidak ada sumber independen. Belum terverifikasi. Situs jomobench.com memang ada, tapi tidak ditemukan kode Fomo bernama ini di sana."
+    },
+    {
+      "code": "llamas",
+      "g": "ai",
+      "src": ""
+    },
+    {
+      "code": "marcnieto",
+      "g": "ai",
+      "src": ""
+    },
+    {
+      "code": "MasterPenguin",
+      "g": "ai",
+      "src": ""
+    },
+    {
+      "claim_en": "Named in a ChatGPT answer, traced to Telegram channel @feng_alpha, post 3531, 11 Sep 2026",
+      "claim_id": "Disebut dalam jawaban ChatGPT, dilacak ke channel Telegram @feng_alpha, post 3531, 11 Sep 2026",
+      "code": "memeking_888",
+      "g": "ai",
+      "src": "",
+      "verdict_en": "Found only in an AI chat answer. The Telegram post was not opened. Unverified.",
+      "verdict_id": "Hanya ditemukan dalam jawaban chat AI. Postingan Telegram itu tidak dibuka. Belum terverifikasi."
+    },
+    {
+      "code": "NakedMoleRat",
+      "g": "ai",
+      "src": ""
+    },
+    {
+      "code": "OFF10",
+      "g": "ai",
+      "src": ""
+    },
+    {
+      "code": "ondex",
+      "g": "ai",
+      "src": ""
+    },
+    {
+      "code": "RapidCalmApe",
+      "g": "ai",
+      "src": ""
+    },
+    {
+      "claim_en": "Named in a ChatGPT answer. Refalder is also the name of the site behind SMARTUSER.",
+      "claim_id": "Disebut dalam jawaban ChatGPT. Refalder juga nama situs di balik SMARTUSER.",
+      "code": "REFALDER",
+      "g": "ai",
+      "src": "",
+      "verdict_en": "Found only in an AI chat answer. No independent source found. Unverified. The site refalder.com is real, but its code is SMARTUSER, not REFALDER.",
+      "verdict_id": "Hanya ditemukan dalam jawaban chat AI. Tidak ada sumber independen. Belum terverifikasi. Situs refalder.com memang ada, tapi kodenya adalah SMARTUSER, bukan REFALDER."
+    },
+    {
+      "claim_en": "Named in a Gemini answer. A different string from rohit40.",
+      "claim_id": "Disebut dalam jawaban Gemini. String yang berbeda dari rohit40.",
+      "code": "rohit",
+      "g": "ai",
+      "src": "",
+      "verdict_en": "Found only in an AI chat answer. No independent source found. Unverified.",
+      "verdict_id": "Hanya ditemukan dalam jawaban chat AI. Tidak ada sumber independen. Belum terverifikasi."
+    },
+    {
+      "code": "SAVE08",
+      "g": "ai",
+      "src": ""
+    },
+    {
+      "code": "SAVE60",
+      "g": "ai",
+      "src": ""
+    },
+    {
+      "code": "SAVE99",
+      "g": "ai",
+      "src": ""
+    },
+    {
+      "code": "Tamarzu_",
+      "g": "ai",
+      "src": ""
+    },
+    {
+      "claim_en": "Named in a ChatGPT answer, traced to a LearnFOMO FAQ",
+      "claim_id": "Disebut dalam jawaban ChatGPT, dilacak ke FAQ LearnFOMO",
+      "code": "TraderGTG",
+      "g": "ai",
+      "src": "",
+      "verdict_en": "Found only in an AI chat answer. The FAQ page was not opened. Unverified.",
+      "verdict_id": "Hanya ditemukan dalam jawaban chat AI. Halaman FAQ itu tidak dibuka. Belum terverifikasi."
+    },
+    {
+      "code": "USA10",
+      "g": "ai",
+      "src": ""
+    },
+    {
+      "code": "VIP40",
+      "g": "ai",
+      "src": ""
+    },
+    {
+      "claim_en": "Found in a search result, 1 Dec 2026. No benefit stated.",
+      "claim_id": "Ditemukan dalam hasil pencarian, 1 Des 2026. Tidak ada manfaat yang dinyatakan.",
+      "code": "vipstock",
+      "g": "ai",
+      "src": "",
+      "verdict_en": "Found in a search result (bestreferrallinks.com), 1 Dec 2026. The page was not read in full. Unverified.",
+      "verdict_id": "Ditemukan dalam hasil pencarian (bestreferrallinks.com), 1 Des 2026. Halaman itu tidak dibaca penuh. Belum terverifikasi."
+    },
+    {
+      "claim_en": "Named in a Gemini answer. A Binance Square creator by that name exists, but no Fomo code from them was found.",
+      "claim_id": "Disebut dalam jawaban Gemini. Kreator Binance Square bernama itu memang ada, tapi tidak ditemukan kode Fomo dari mereka.",
+      "code": "welinkBTC",
+      "g": "ai",
+      "src": "",
+      "verdict_en": "Found only in an AI chat answer. A spot check found the creator but no Fomo code or link from them. Unverified.",
+      "verdict_id": "Hanya ditemukan dalam jawaban chat AI. Pengecekan spot menemukan kreatornya tapi tidak ada kode atau link Fomo dari mereka. Belum terverifikasi."
+    },
+    {
+      "code": "wellnet26aug",
+      "g": "ai",
+      "src": ""
+    },
+    {
+      "code": "X619U0LD",
+      "g": "ai",
+      "src": ""
+    },
+    {
+      "code": "xZelphor",
+      "g": "ai",
+      "src": ""
+    }
+  ]
+}
