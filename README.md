@@ -1,7 +1,7 @@
 # fomo-referral-code
 
 Fomo referral code CODE10: what it is, how to enter it, the after-signup
-rule, and a registry of 116 Fomo referral codes. Fee tables are supporting
+rule, and a registry of 117 Fomo referral codes. Fee tables are supporting
 data for the discount, not the headline.
 
 ## What CODE10 gives you
@@ -46,11 +46,11 @@ changed to a different one." One guide gets this wrong: fomo-trading.com
 says a recorded referrer can be changed through support. The article says
 the opposite (checked 2 Dec 2026).
 
-## Registry: 116 codes
+## Registry: 117 codes
 
 `data/fomo-referral-code-registry.csv` and
-`data/fomo-referral-code-registry.json`: 116 Fomo referral codes with the
-claim, the source and the verdict for each. Honest 10%: 38. Inflated
+`data/fomo-referral-code-registry.json`: 117 Fomo referral codes with the
+claim, the source and the verdict for each. Honest 10%: 39. Inflated
 claim: 16. Cashback promise: 2. AI report only: 33. No footprint: 20.
 Dead: 2. Suspicious: 2. This site: 3. A code loading on the invite page
 proves nothing: the invite page renders for any string.
@@ -59,7 +59,7 @@ proves nothing: the invite page renders for any string.
 
 - CODE10: 10% off, $4.50 per $1,000. Verified live in the app.
 - DEAL: 17.5% cashback promised, $3.71 per $1,000 IF paid. No payout
-  proof; payout log page returns 404 (checked 3 Dec 2026). Only
+  proof; payout log page returns 404 (checked 8 Dec 2026). Only
   documented payment is $700 in flat $50 upfront payments, Sep-Oct 2026.
 - JOIN2026: 15% cashback promised, $3.83 per $1,000 IF paid. No payout
   proof; first round fell due 1 Dec 2026, payouts rescheduled to Jan
@@ -72,7 +72,7 @@ code does not pay. Only that no payout proof is published.
 
 - `index.html`: the referral index page, published on GitHub Pages.
 - `data/fomo-referral-code-registry.csv` and
-  `data/fomo-referral-code-registry.json`: the 116-code registry.
+  `data/fomo-referral-code-registry.json`: the 117-code registry.
 - `data/fomo-fee-schedule.csv` and `data/fomo-fee-schedule.json`:
   supporting fee data (Solana lowest-fee route, other routes, 7 EVM
   chains, perps, lowered-fee majors). Fee bands checked 1 Dec 2026.

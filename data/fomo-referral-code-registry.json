@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "Fomo referral code registry",
-    "codes_count": 116,
-    "checked": "2026-12-03",
-    "checked_note": "Most rows checked 1 Dec 2026. DEAL and JOIN2026 cashback claims re-verified live 3 Dec 2026: DEAL still 17.5%, JOIN2026 still 15%, DEAL payout log page still 404.",
+    "codes_count": 117,
+    "checked": "2026-12-08",
+    "checked_note": "Most rows checked 1 Dec 2026. Welcomes added 8 Dec 2026 (honest 10%, fomoapp.trade). DEAL cashback claim re-verified live 8 Dec 2026: still 17.5%; payout log page still 404. JOIN2026 cashback claim still 15% (site unreachable from this environment, confirmed via index).",
     "sources_note": "Built from the 1 Dec 2026 competitor database (208 rows, 80 codes), the 1 Dec 2026 Fomo referral database (209 rows), ChatGPT and Gemini interrogations (1 Dec 2026), and a spot-check search (1 Dec 2026). Invite-page loading is NOT proof: fomo.family/r/<anything> renders the same invite page for any string, so a code is only listed as verified when a second source confirms it."
   },
   "groups": {
@@ -639,6 +639,15 @@
       "src": "https://referralcode.site/fomo-referral-code-renamed-handle/",
       "verdict_en": "Dead. The owner renamed their handle, so the old code stopped working and the fee went back to 0.50%. The cautionary case is on this site.",
       "verdict_id": "Mati. Pemiliknya mengganti handle, jadi kode lama berhenti berfungsi dan fee kembali ke 0,50%. Kasus peringatannya ada di situs ini."
+    },
+    {
+      "claim_en": "10% off trading fees (0.50% to 0.45%)",
+      "claim_id": "Diskon 10% atas fee trading (0,50% jadi 0,45%)",
+      "code": "Welcomes",
+      "g": "honest",
+      "src": "https://fomoapp.trade/",
+      "verdict_en": "Honest 10%, as Fomo documents. Page defects noted 8 Dec 2026: states \"~0.45% per trade\" without the 0.50% standard rate; calls the discount \"roughly 10% (per third-party sources)\"; add-code FAQ omits the documented support-attach path; \"Self-custodial\" contradicts \"Fomo holds the keys\"; names 4 chains, not 8.",
+      "verdict_id": "Jujur 10%, sesuai dokumen Fomo. Cacat halaman dicatat 8 Des 2026: menyatakan \"~0,45% per trade\" tanpa tarif standar 0,50%; menyebut diskon \"kurang-lebih 10% (menurut sumber pihak ketiga)\"; FAQ tambah kode tidak menyebut jalur support-attach yang terdokumentasi; \"Self-custodial\" bertentangan dengan \"Fomo holds the keys\"; menyebut 4 chain, bukan 8."
     },
     {
       "code": "3Pump",
