@@ -66,7 +66,7 @@ def fee_with_code10(amount):
 
 
 def fee_evm(amount, with_code):
-    """Spot fee on the other 7 chains: percentage rate with a $0.95 floor."""
+    """Spot fee on the other 8 chains (incl. Ink, added 23 Dec 2026): percentage rate with a $0.95 floor."""
     amount = Decimal(str(amount))
     rate = Decimal("0.0045") if with_code else Decimal("0.005")
     return max(amount * rate, Decimal("0.95"))

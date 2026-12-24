@@ -74,8 +74,8 @@ code does not pay. Only that no payout proof is published.
 - `data/fomo-referral-code-registry.csv` and
   `data/fomo-referral-code-registry.json`: the 117-code registry.
 - `data/fomo-fee-schedule.csv` and `data/fomo-fee-schedule.json`:
-  supporting fee data (Solana lowest-fee route, other routes, 7 EVM
-  chains, perps, lowered-fee majors). Fee bands checked 1 Dec 2026.
+  supporting fee data (Solana lowest-fee route, other routes, 8 other
+  chains including Ink (nine in total, one balance), perps, lowered-fee majors). Fee bands checked 1 Dec 2026; Ink added 23 Dec 2026.
 - `CHANGELOG.md`: every number change, dated.
 - `scripts/verify_fomo_fees.py`: recomputes the fees and the cashback
   maths and checks the CSV rows. Run `python3 scripts/verify_fomo_fees.py

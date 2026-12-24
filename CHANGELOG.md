@@ -4,6 +4,15 @@ Every number change in this repo, with the date it was verified. Only dates
 verified from a live check or a dated Help Center update are listed. Nothing
 here is dated by guesswork.
 
+## 2026-12-23
+
+- Ink added as the ninth Fomo chain (nine chains, one balance). Ink is EVM,
+  same EVM address in the app, needs app 1.113 or later, deposit USDC on
+  Ink with the minimum shown on the deposit screen, trades at 0.50% plus
+  network fee (0.45% plus network fee with CODE10), explorer.inkonchain.com.
+  Other-chains fee row renamed from 7 to 8 chains. Help Center updated
+  23 Dec 2026.
+
 ## 2026-12-08
 
 - Registry grew 116 to 117 codes: Welcomes added (honest 10%, fomoapp.trade, checked 8 Dec 2026). Page defects noted: states "~0.45% per trade" without the 0.50% standard rate; calls the discount "roughly 10% (per third-party sources)"; add-code FAQ omits the documented support-attach path; "Self-custodial" contradicts "Fomo holds the keys"; names 4 chains, not 8.

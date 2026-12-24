@@ -61,14 +61,14 @@
       "checked": "2026-12-01"
     },
     {
-      "route": "Other 7 chains (Base BNB Chain Monad Ethereum Robinhood Chain Arc Elysium)",
+      "route": "Other 8 chains (Base BNB Chain Monad Ethereum Robinhood Chain Arc Elysium Ink)",
       "trade_size_min_usd": "0",
       "trade_size_max_usd": "",
       "fee_without_code": "0.50% + network fee",
       "fee_with_code10": "0.45% + network fee",
       "status": "Verified",
       "source": "HC 14436214",
-      "checked": "2026-12-01"
+      "checked": "2026-12-23"
     },
     {
       "route": "Perpetual futures (perps)",
