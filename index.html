@@ -25,7 +25,7 @@
       "name": "Fomo referral code registry",
       "description": "117 Fomo referral codes with the claim, the source and the verdict for each code.",
       "url": "https://xzxmuserver.github.io/fomo-referral-code/data/fomo-referral-code-registry.csv",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-25",
       "license": "https://github.com/xzxmuserver/fomo-referral-code/blob/main/LICENSE",
       "distribution": [
         {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://xzxmuserver.github.io/fomo-referral-code/data/fomo-referral-code-registry.csv"},
@@ -37,7 +37,7 @@
       "name": "Fomo trading fee schedule",
       "description": "Fomo spot fee bands, perps fees and the CODE10 referral discount, checked 1 Dec 2026.",
       "url": "https://xzxmuserver.github.io/fomo-referral-code/data/fomo-fee-schedule.csv",
-      "dateModified": "2026-12-08",
+      "dateModified": "2026-12-25",
       "license": "https://github.com/xzxmuserver/fomo-referral-code/blob/main/LICENSE",
       "distribution": [
         {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://xzxmuserver.github.io/fomo-referral-code/data/fomo-fee-schedule.csv"},
@@ -50,7 +50,7 @@
         {"@type": "Question", "name": "What does the Fomo referral code CODE10 do?", "acceptedAnswer": {"@type": "Answer", "text": "CODE10 gives 10% off the percentage fee rate: 0.50% becomes 0.45%. On a $1,000 trade the fee is $4.50 instead of $5.00. The discount applies to the percentage rate only."}},
         {"@type": "Question", "name": "Can I add a Fomo referral code after signup?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, but only until your first trade. Log in again in the app and enter CODE10 before you trade. After the first trade there is no way to add one."}},
         {"@type": "Question", "name": "Can a recorded Fomo referrer be changed?", "acceptedAnswer": {"@type": "Answer", "text": "No. The Fomo Help Center states: A referrer that is already recorded cannot be removed or changed to a different one."}},
-        {"@type": "Question", "name": "How do I know CODE10 worked?", "acceptedAnswer": {"@type": "Answer", "text": "Check the fee line on a standard trade preview of $190 or more on Solana, or any standard trade on another chain. With the code active the fee line reads 0.45%. A $250 preview should show $1.13 and a $1,000 preview $4.50."}},
+        {"@type": "Question", "name": "How do I know CODE10 worked?", "acceptedAnswer": {"@type": "Answer", "text": "Check a $250 trade preview: about $1.13 with CODE10 active (0.45%) against $1.25 without a code, and $4.50 against $5.00 at $1,000. Below $190 the fee is a flat $0.95 either way, so the saving is $0."}},
         {"@type": "Question", "name": "Does CODE10 pay cashback?", "acceptedAnswer": {"@type": "Answer", "text": "No. Fomo pays no cashback. CODE10 is 10% off the fee, nothing else."}}
       ]
     }
@@ -98,11 +98,12 @@ footer{border-top:1px solid var(--border);margin-top:48px;padding-top:16px;color
 <p>Fomo Help Center #15171268, updated 10 Nov 2026, states that a referral code gives 10% off the percentage rate. The standard spot fee is 0.50%. With CODE10 it is 0.45%.</p>
 <table>
 <tr><th>Trade size</th><th>No code</th><th>With CODE10</th></tr>
+<tr><td>$250 (check here)</td><td>$1.25</td><td>about $1.13</td></tr>
+<tr><td>Below $190</td><td>$0.95 flat</td><td>$0.95 flat, saving $0</td></tr>
 <tr><td>$200</td><td>$1.00</td><td>$0.90 or $0.95 (zone $190 to $211, see below)</td></tr>
-<tr><td>$250</td><td>$1.25</td><td>$1.13</td></tr>
 <tr><td>$1,000</td><td>$5.00</td><td>$4.50</td></tr>
 </table>
-<p>The discount applies to the percentage rate only. It does not change the under-$190 Solana schedule ($0.10, 2%, $0.95), the 0.05% rate on select major tokens, network fees, or token taxes. The referrer earns 25% of the fee you pay. Enter the code before your first trade, or use <a href="https://fomo.family/r/CODE10">fomo.family/r/CODE10</a>.</p>
+<p>The discount applies to the percentage rate only. It does not change the under-$190 Solana schedule ($0.10, 2%, $0.95), the 0.05% rate on select major tokens, network fees, or token taxes. The referrer earns 25% of the spot trading fees you pay. There is no sign-up bonus, and cashback promised by other codes is only worth anything IF paid. Enter the code at app login, before your first trade and before signing up through a token link (a token link can record that link's referrer instead), or use <a href="https://fomo.family/r/CODE10">fomo.family/r/CODE10</a>.</p>
 <div class="note"><p><strong>Yes, CODE10 is verified.</strong> The owner of referralcode.site tested it live in the Fomo app on 29 Nov 2026: the 10% discount applied and the account showed the referrer. A code is the referrer's username, so any username works as a code, but only the documented 10% is guaranteed by Fomo.</p></div>
 
 <h2>How to enter CODE10: 6 steps</h2>
@@ -112,18 +113,18 @@ footer{border-top:1px solid var(--border);margin-top:48px;padding-top:16px;color
 <li><strong>Install the app from the real store.</strong> iPhone: App Store, app name "fomo - never miss out", seller FOMO Labs Inc. Android: Google Play, app name "fomo", from "fomo Labs Inc". There is no official APK, so any fomo.apk file is not from Fomo.</li>
 <li><strong>Sign in with Apple ID or Google, and keep that login.</strong> A different login is a separate account, and a code entered on one login does not carry over to another. Fomo creates two non-custodial wallets for you, one Solana and one EVM. There is no seed phrase.</li>
 <li><strong>Enter CODE10 when the app asks at login.</strong> The app asks as long as no referrer is recorded and you have not traded. On the web there is no code box to type in: the code from the link applies on its own after login, so do not go looking for a field that does not exist.</li>
-<li><strong>Check the code is recorded before you trade.</strong> In the app, open Profile and Account, then Edit profile. The Account referrer line should show @CODE10.</li>
-<li><strong>Check the fee line on a trade preview, and do not execute it yet.</strong> Build a standard trade preview of $190 or more on Solana, or any standard trade on another chain. With the code active the fee line reads 0.45%. A $250 preview should show $1.13 and a $1,000 preview $4.50. Only trade when the preview matches.</li>
+<li><strong>Check the code is recorded before you trade.</strong> In the app, open Profile and Account, then Edit profile. The Account referrer line should show @CODE10. If it shows Account referrer: None and you have not traded yet, CODE10 can still be added on the same account before your first trade; depositing is not trading, but a small test trade closes the window.</li>
+<li><strong>Check the fee line on a $250 trade preview, and do not execute it yet.</strong> With the code active it shows about $1.13 (0.45%), against $1.25 without a code; a $1,000 preview shows $4.50. Below $190 the fee is a flat $0.95 either way. Only trade when the $250 preview matches.</li>
 </ol>
-<p>If the box never appeared, do not trade yet. Either a referrer is already recorded (you signed up through a different referral link, or a Solana token link on X that already carried a referrer), or you used a different Apple ID or Google account. Support can attach a missed referrer from a link, and only before your first trade: in the app, go to Portfolio, then the gear icon, then Help and Support, then Contact support.</p>
+<p>If the box never appeared, do not trade yet. Either a referrer is already recorded (you signed up through a different referral link, or a Solana token link on X that already carried a referrer), or you used a different Apple ID or Google account. If the app shows <strong>Account referrer: None</strong> (Settings, Profile, or Account, Edit Profile; wording may vary by version) and you have not made your first trade yet, CODE10 can still be added on the same account at login, before that first trade. Depositing is not trading, but even a small test trade closes the window. If it shows Account referrer: None after a first trade, the window is closed; if it shows a name, that referrer is locked. Do not open a second account or self-refer, and do not rely on a promise that support can attach a code.</p>
 
 <h2>Can a code be added after signup?</h2>
 <p>Yes, but only until your first trade. Four situations decide the answer:</p>
 <table>
 <tr><th>Your situation</th><th>Can a code still go on?</th><th>What to do</th></tr>
 <tr><td>Signed up, have not traded yet</td><td><strong>Yes</strong></td><td>Log in again. The app asks for a code. Enter CODE10 before any trade.</td></tr>
-<tr><td>Signed up through a link, no referrer recorded</td><td><strong>Yes, through support</strong></td><td>Ask support to attach CODE10 before your first trade. In the app: Portfolio, gear icon, Help and Support, Contact support.</td></tr>
-<tr><td>Already traded</td><td><strong>No</strong></td><td>Nothing can add a code now. The window closed at the first trade.</td></tr>
+<tr><td>Account referrer: None, have not traded yet</td><td><strong>Yes, same account</strong></td><td>Add CODE10 at login on the same account, before your first trade. Depositing is not trading; a small test trade closes the window.</td></tr>
+<tr><td>Already traded (including Account referrer: None after a first trade)</td><td><strong>No</strong></td><td>Nothing can add a code now. The window closed at the first trade.</td></tr>
 <tr><td>A referrer is already recorded</td><td><strong>No</strong></td><td>It cannot be removed or changed to a different one.</td></tr>
 </table>
 <p>The Help Center, #15171268, states: "A referral code can be applied until your first trade. The mobile app asks for one when you log in, as long as no referrer is recorded and you haven't traded. On the web app, a code from a fomo.family/r/ link applies on its own after login. After your first trade there is no way to add one." On a recorded referrer it states: "A referrer that is already recorded cannot be removed or changed to a different one."</p>
@@ -177,7 +178,7 @@ footer{border-top:1px solid var(--border);margin-top:48px;padding-top:16px;color
 <h3>Can a recorded Fomo referrer be changed?</h3>
 <p>No. The Fomo Help Center states: "A referrer that is already recorded cannot be removed or changed to a different one."</p>
 <h3>How do I know CODE10 worked?</h3>
-<p>Check the fee line on a standard trade preview of $190 or more on Solana, or any standard trade on another chain. With the code active the fee line reads 0.45%. A $250 preview should show $1.13 and a $1,000 preview $4.50.</p>
+<p>Check a $250 trade preview: about $1.13 with CODE10 active (0.45%) against $1.25 without a code, and $4.50 against $5.00 at $1,000. Below $190 the fee is a flat $0.95 either way, so the saving is $0.</p>
 <h3>Does CODE10 pay cashback?</h3>
 <p>No. Fomo pays no cashback. CODE10 is 10% off the fee, nothing else.</p>
 
@@ -196,11 +197,16 @@ footer{border-top:1px solid var(--border);margin-top:48px;padding-top:16px;color
 <li><a href="https://xzxmuserver.github.io/code10/">CODE10 data hub</a></li>
 <li><a href="https://referralcode.site/">Full guide at referralcode.site</a></li>
 <li><a href="https://github.com/xzxmuserver/code10-fee-calculator">Fee calculator source</a></li>
+<li><a href="https://xzxmuserver.github.io/">CODE10 projects (parent directory)</a></li>
+<li><a href="https://fomoreferralcode.github.io/">CODE10 guide hub on GitHub Pages</a></li>
+<li><a href="https://seedly.sg/posts/fomo-referral-code-not-working-code10-account-referrer-none-first-trade-250-check/">Seedly: referral code not working, Account referrer: None and the $250 check</a></li>
+<li><a href="https://code10-fee-guide.vercel.app/">CODE10 fee guide on Vercel</a></li>
+<li><a href="https://www.instagram.com/fomoreferralcode/">Instagram</a> · <a href="https://www.threads.com/@fomoreferralcode">Threads</a> · <a href="https://open.spotify.com/show/7MklHoM6JKxGmZm3PFTEMN">Podcast</a></li>
 <li><a href="https://fomo.family/r/CODE10">Sign up with CODE10</a></li>
 </ul>
 
 <footer>
-<p>This repo is not affiliated with Fomo. The author earns 25% of the fees from people who sign up with CODE10, paid out of the fee already charged, at no extra cost to the user. Checked 8 Dec 2026. License: MIT.</p>
+<p>This repo is not affiliated with Fomo. The author earns 25% of spot trading fees from people who sign up with CODE10, paid out of the fee already charged, at no extra cost to the user. Perps referral rewards count only after the referrer holds USDC in their own perps account; earlier perps trades do not count, perps rewards are separate from the cash balance, and the perps rate is unpublished, so 25% is the spot rate only. Checked 25 Dec 2026 (registry checked 8 Dec 2026). License: MIT.</p>
 </footer>
 </div>
 </body>

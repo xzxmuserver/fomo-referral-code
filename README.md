@@ -10,15 +10,17 @@ A Fomo referral code is the username of the person who referred you. Fomo
 Help Center #15171268 (updated 10 Nov 2026) states that a referral code
 gives 10% off the percentage fee rate: 0.50% becomes 0.45%.
 
+- $250 trade (check here): $1.25 with no code, about $1.13 with CODE10
+- Below $190: flat $0.95 with or without a code, saving $0
 - $200 trade: $1.00 with no code, $0.90 or $0.95 with CODE10 (zone $190
-  to $211, unresolved)
-- $250 trade: $1.25 with no code, $1.13 with CODE10
+  to $211, unresolved, so a $200 preview cannot settle it)
 - $1,000 trade: $5.00 with no code, $4.50 with CODE10
 
 The discount applies to the percentage rate only. It does not change the
 under-$190 Solana schedule ($0.10, 2%, $0.95), the 0.05% rate on select
-major tokens, network fees, or token taxes. The referrer earns 25% of the
-fee you pay. CODE10 was verified live by the site owner in the Fomo app
+major tokens, network fees, or token taxes. The referrer earns 25% of
+the spot trading fees you pay. No sign-up bonus; other codes' cashback
+only counts IF paid. Nine chains, one cash balance: Solana, Base, BNB Chain, Monad, Ethereum, Robinhood Chain, Arc, Elysium and Ink. CODE10 was verified live by the site owner in the Fomo app
 on 29 Nov 2026: the 10% discount applied.
 
 ## How to enter CODE10
@@ -30,16 +32,20 @@ you will trade on, then install the app from the real store (App Store
 Labs Inc), sign in with Apple ID or Google, and enter CODE10 when the app
 asks at login. On the web there is no code box: the code from the link
 applies on its own after login. Before you trade, check Profile, Account,
-Edit profile: the Account referrer line should show @CODE10. Then check
-the fee line on a trade preview of $190 or more: with the code active it
-reads 0.45%.
+Edit profile: the Account referrer line should show @CODE10. If it shows
+Account referrer: None and you have not traded yet, CODE10 can still be
+added on the same account at login, before your first trade; depositing
+is not trading, but a small test trade closes the window. Then check a
+$250 trade preview: about $1.13 with CODE10 against $1.25 without.
 
 ## Can a code be added after signup?
 
 Yes, but only until your first trade. Signed up and not traded: log in
-again, the app asks for a code. Signed up through a link with no referrer
-recorded: support can attach CODE10, and only before your first trade.
-Already traded: no, the window closed at the first trade. A referrer
+again, the app asks for a code. Account referrer: None with no first
+trade: add CODE10 on the same account at login, before trading; do not
+rely on a promise that support can attach a code, and never open a second
+account. Already traded (including None after a first trade): no, the
+window closed at the first trade. A referrer
 already recorded: no, it cannot be removed or changed. The Help Center
 states: "A referrer that is already recorded cannot be removed or
 changed to a different one." One guide gets this wrong: fomo-trading.com
@@ -97,14 +103,32 @@ code does not pay. Only that no payout proof is published.
 
 - [CODE10 data hub](https://xzxmuserver.github.io/code10/)
 - [Full guide at referralcode.site](https://referralcode.site/)
+- [CODE10 projects, parent directory](https://xzxmuserver.github.io/)
+- [CODE10 guide hub](https://fomoreferralcode.github.io/)
+- [Fomo sign-up bonus: no welcome bonus, check the 10% fee discount at $250](https://seedly.sg/posts/fomo-sign-up-bonus-code10-no-welcome-bonus-check-the-10-fee-discount-at-250/)
+- [Fomo invite code, promo code and discount code for 10% off trading fees](https://seedly.sg/posts/fomo-invite-code-code10-promo-and-discount-code-for-10-off-trading-fees/)
+- [Fomo app download in Singapore: official app, eligibility and the $250 fee check](https://seedly.sg/posts/fomo-app-download-singapore-code10-official-app-eligibility-and-250-fee-check/)
+- [Fomo creator rewards: use the code first, then your own username link](https://seedly.sg/posts/fomo-creator-rewards-code10-use-the-code-first-then-your-own-username-link/)
+- [Fomo trading fees: 0.50% to 0.45% spot fee, check the $250 preview](https://seedly.sg/posts/fomo-trading-fees-code10-0-50-to-0-45-spot-fee-check-the-250-preview/)
+- [Fomo referral code not working: Account referrer: None, first trade and the $250 check](https://seedly.sg/posts/fomo-referral-code-not-working-code10-account-referrer-none-first-trade-250-check/)
+- [Fomo coupon code 2027: working 10% off spot fees, no bonus promise](https://seedly.sg/posts/fomo-coupon-code-2027-code10-working-10-off-spot-fees-no-bonus-promise/)
+- [CODE10 fee guide on Vercel](https://code10-fee-guide.vercel.app/)
+- [Best Fomo referral code (Vercel)](https://code10-fee-guide.vercel.app/best-fomo-referral-code/)
+- [Fomo coupon code 2027 (Vercel)](https://code10-fee-guide.vercel.app/fomo-coupon-code-2027/)
+- [How to enter a Fomo referral code (Vercel)](https://code10-fee-guide.vercel.app/how-to-enter-fomo-referral-code/)
+- [Fomo fee check at $250 (Vercel)](https://code10-fee-guide.vercel.app/fomo-fee-check-250/)
+- [CODE10 on Instagram (@fomoreferralcode)](https://www.instagram.com/fomoreferralcode/)
+- [CODE10 on Threads (@fomoreferralcode)](https://www.threads.com/@fomoreferralcode)
+- [Fomo Referral Code CODE10 podcast on Spotify](https://open.spotify.com/show/7MklHoM6JKxGmZm3PFTEMN)
+- [Fomo Referral Code CODE10 podcast RSS](https://anchor.fm/s/11aff2b64/podcast/rss)
 - [Fee calculator source](https://github.com/xzxmuserver/code10-fee-calculator)
 - [Sign up with CODE10](https://fomo.family/r/CODE10)
 
 ## Disclosure
 
-This repo is not affiliated with Fomo. The author earns 25% of the fees
-from people who sign up with CODE10, paid out of the fee already charged,
-at no extra cost to the user. Use CODE10 through
+This repo is not affiliated with Fomo. The author earns 25% of spot
+trading fees from people who sign up with CODE10, paid out of the fee
+already charged, at no extra cost to the user. Perps referral rewards count only after the referrer holds USDC in their own perps account; earlier perps trades do not count, perps rewards are separate from the cash balance, and the perps rate is unpublished, so 25% is the spot rate only. Use CODE10 through
 [fomo.family/r/CODE10](https://fomo.family/r/CODE10) before your first trade.
 
 ## License

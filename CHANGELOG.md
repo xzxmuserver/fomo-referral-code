@@ -4,6 +4,17 @@ Every number change in this repo, with the date it was verified. Only dates
 verified from a live check or a dated Help Center update are listed. Nothing
 here is dated by guesswork.
 
+## 2026-12-25
+
+- Refresh: $250 preview leads the fee check (about $1.13 with CODE10
+  against $1.25 without; below $190 flat $0.95, saving $0). Account
+  referrer: None rescue wording replaces the support-attach promise.
+  Disclosure now states 25% of spot trading fees plus the perps USDC
+  condition (earlier perps trades do not count, separate from cash
+  balance, rate unpublished). Seedly, Vercel, Instagram, Threads and
+  podcast links added; parent directory and guide-hub bridges added.
+  Registry itself unchanged (117 codes, checked 8 Dec 2026).
+
 ## 2026-12-23
 
 - Ink added as the ninth Fomo chain (nine chains, one balance). Ink is EVM,
